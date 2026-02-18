@@ -1,0 +1,29 @@
+<template>
+    <lightning-card title="Engagement Summary" icon-name="standard:task">
+        <div class="slds-p-around_medium">
+
+            <p>
+                <strong>Opportunity Amount:</strong>
+                <lightning-formatted-number
+                    value={opportunityAmount}
+                    format-style="currency">
+                </lightning-formatted-number>
+            </p>
+
+            <p>
+                <strong>Completed Tasks:</strong> {completedTasks}</p>
+
+            <p>
+                <strong>Upcoming Events:</strong> {upcomingEvents}</p>
+
+            <div class="slds-m-top_medium">
+                <lightning-button
+                    label="Quick Follow-Up Call"
+                    variant="brand"
+                    onclick={handleFollowUp}>
+                </lightning-button>
+            </div>
+
+        </div>
+    </lightning-card>
+</template>
